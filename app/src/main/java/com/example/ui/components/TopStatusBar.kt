@@ -94,7 +94,7 @@ fun TopStatusBar(
                 ) {
                     Image(
                         painter = painterResource(id = R.drawable.ic_omnirate_mark),
-                        contentDescription = "OmniRate Global logo",
+                        contentDescription = "Rate to Rate Global logo",
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
                             .size(36.dp)
@@ -103,7 +103,7 @@ fun TopStatusBar(
                     Spacer(modifier = Modifier.width(10.dp))
                     Column {
                         Text(
-                            text = "OmniRate Global",
+                            text = "Rate to Rate Global",
                             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                             color = MaterialTheme.colorScheme.onSurface,
                             maxLines = 1,

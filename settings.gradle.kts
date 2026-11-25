@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "OmniRate Global"
+rootProject.name = "Rate to Rate Global"
 
 include(":app")

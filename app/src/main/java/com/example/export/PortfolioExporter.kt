@@ -21,7 +21,7 @@ object PortfolioExporter {
 
     fun defaultFileName(extension: String): String {
         val stamp = SimpleDateFormat("yyyyMMdd_HHmm", Locale.US).format(Date())
-        return "OmniRate_Portfolio_$stamp.$extension"
+        return "RateToRate_Portfolio_$stamp.$extension"
     }
 
     fun writeCsv(
@@ -32,7 +32,7 @@ object PortfolioExporter {
         val nowFormatted = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())
         val sb = StringBuilder()
 
-        sb.appendLine("# OmniRate Global - FX Treasury Portfolio Export")
+        sb.appendLine("# Rate to Rate Global - FX Treasury Portfolio Export")
         sb.appendLine("# Generated:,$nowFormatted")
         sb.appendLine("# Base Currency:,${summary.baseCurrency.code} (${summary.baseCurrency.name})")
         sb.appendLine("# Rate Source:,\"${syncStatus.providerName} (${syncStatus.lastSyncedFormatted})\"")
@@ -163,7 +163,7 @@ object PortfolioExporter {
             // Header Banner
             canvas.drawRect(0f, 0f, pageWidth.toFloat(), 92f, headerBgPaint)
             canvas.drawRect(0f, 88f, pageWidth.toFloat(), 92f, accentPaint)
-            canvas.drawText("OmniRate Global — FX Portfolio Statement", margin, 38f, titlePaint)
+            canvas.drawText("Rate to Rate Global — FX Portfolio Statement", margin, 38f, titlePaint)
             canvas.drawText(
                 "Generated: $generatedAt   •   Feed: ${syncStatus.providerName} (${syncStatus.lastSyncedFormatted})",
                 margin,
@@ -242,7 +242,7 @@ object PortfolioExporter {
 
             // Footer
             canvas.drawText(
-                "OmniRate Global • Developed by tech with gowelo (twg)   |   Page ${pageIdx + 1} of ${chunks.size}",
+                "Rate to Rate Global • Developed by tech with gowelo (twg)   |   Page ${pageIdx + 1} of ${chunks.size}",
                 margin,
                 pageHeight - 24f,
                 footerPaint
@@ -284,11 +284,11 @@ object PortfolioExporter {
             putExtra(Intent.EXTRA_STREAM, uri)
             putExtra(
                 Intent.EXTRA_SUBJECT,
-                "OmniRate Global Portfolio Report (${summary.baseCurrency.code})"
+                "Rate to Rate Global Portfolio Report (${summary.baseCurrency.code})"
             )
             putExtra(
                 Intent.EXTRA_TEXT,
-                "Attached is my OmniRate Global currency portfolio statement valued at ${summary.baseCurrency.symbol} ${RateFormatters.formatAmount(summary.totalValue)} ${summary.baseCurrency.code}."
+                "Attached is my Rate to Rate Global currency portfolio statement valued at ${summary.baseCurrency.symbol} ${RateFormatters.formatAmount(summary.totalValue)} ${summary.baseCurrency.code}."
             )
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }

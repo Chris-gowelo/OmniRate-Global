@@ -625,7 +625,7 @@ fun TradeHubScreen(
                         verticalArrangement = Arrangement.spacedBy(4.dp)
                     ) {
                         Text(
-                            text = "OmniRate Global • Offline-First FX Architecture",
+                            text = "Rate to Rate Global • Offline-First FX Architecture",
                             style = MaterialTheme.typography.titleSmall,
                             color = MaterialTheme.colorScheme.onSurface
                         )

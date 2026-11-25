@@ -47,7 +47,7 @@ class FxIntelligenceRepository {
     suspend fun fetchMarketIntelligence(userTopic: String): Result<GroundedFxBrief> {
         return try {
             val prompt = buildString {
-                appendLine("You are an institutional FX & Central Bank research analyst for OmniRate Global.")
+                appendLine("You are an institutional FX & Central Bank research analyst for Rate to Rate Global.")
                 appendLine("Use Google Search to retrieve up-to-date, factual information on: $userTopic")
                 appendLine("Provide a concise, structured 3-to-5 bullet executive brief covering:")
                 appendLine("1. Latest central bank policy rates, official reference rate developments, or spot market drivers.")

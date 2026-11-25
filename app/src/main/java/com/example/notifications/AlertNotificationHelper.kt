@@ -67,7 +67,7 @@ class AlertNotificationHelper(private val context: Context) {
         )
 
         val directionWord = if (isAbove) "rose above" else "dropped below"
-        val title = "OmniRate Alert: $pair"
+        val title = "Rate to Rate Alert: $pair"
         val message = "$pair $directionWord ${RateFormatters.formatRate(targetRate)} " +
             "(Live: ${RateFormatters.formatRate(currentRate)})"
 
