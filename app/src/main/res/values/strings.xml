@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">OmniRate Global</string>
+    <string name="app_tagline">Institutional FX &amp; Trade Terminal</string>
+    <string name="developer_attribution">Developed by tech with gowelo (twg)</string>
+    <string name="nav_convert">Convert</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_charts">Charts</string>
+    <string name="nav_trade_hub">Trade Hub</string>
+    <string name="offline_badge_prefix">Offline Mode — Last synced:</string>
+    <string name="live_badge_prefix">Live Feed</string>
+    <string name="copied_to_clipboard">Copied rate to clipboard</string>
+    <string name="notification_channel_id">omnirate_price_alerts</string>
+    <string name="notification_channel_name">FX Rate Alerts</string>
+    <string name="notification_channel_desc">Notifications when monitored currency pairs cross your target threshold.</string>
+</resources>

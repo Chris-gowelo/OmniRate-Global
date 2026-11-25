@@ -1,0 +1,6 @@
+{
+  "name": "OmniRate Global",
+  "description": "International Foreign Exchange (Forex) & Trade Rate terminal with live multi-currency conversion across 160+ currencies, spread simulator, market watchlist, interactive historical charts, global forex session clock, rate alerts, and offline-first caching. Developed by tech with gowelo (twg).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
